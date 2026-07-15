@@ -2,8 +2,10 @@ public class App {
     public static void main(String[] args) throws Exception {
         //runFibonaci();
         //runFibonaciRecPD();
-        runFibonaciIterativo();
-        runFibonaciEsp();
+        //runFibonaciIterativo();
+        //runFibonaciEsp();
+        Maze maze = new Maze();
+        
     }
 
         private static void runFibonaciEsp() {
